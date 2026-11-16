@@ -12,16 +12,46 @@
 </p>
 
 <p align="center">
+  <a href="#configuration">Configuration</a> ·
   <a href="#install">Install</a> ·
   <a href="https://github.com/krate-apps/fleet">Fleet</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket">Official bucket</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket/blob/main/extensions.md">All extensions</a> ·
   <a href="https://github.com/krate-apps/fleet/blob/main/docs/developer/create-extension.md">Create an extension</a>
+
 </p>
 
 ---
 
 <p align="center"><code>org.fleet.crossseed</code> · official Fleet extension · SDK worker package</p>
+
+
+<!-- fleet-config:start -->
+## Configuration
+
+Turn this extension **on/off** with **Extensions → Activate / Deactivate**. There is no separate Enabled checkbox in settings; Apply only saves options. After a Fleet host upgrade, use **Reload workers** if RPC returns `extension worker not active`.
+
+### Parameters
+
+#### Cross-seed targets and scan
+
+Find cross-seed candidates from existing data.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Scan interval (seconds) (`intervalSec`) | number | yes | How often the worker wakes up. Placeholder: `60` Advanced (under More options). |
+| Only send complete torrents (`onlyComplete`) | boolean | no | — |
+| Skip if already on target (`skipIfPresent`) | boolean | no | — |
+| Target gateway IDs (`targetGatewayIdsText`) | textarea | no | One gateway id per line. Advanced (under More options). |
+
+### Actions
+
+| Action | Notes |
+| --- | --- |
+| Scan now | Primary; Target: `global` |
+| Cross-seed | Target: `selection` |
+
+<!-- fleet-config:end -->
 
 ## Install
 
