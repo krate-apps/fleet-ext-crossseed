@@ -1,0 +1,17 @@
+{
+  "actions.cross-seed-now.label": "Cross-seed",
+  "actions.scan-now.label": "Scanner maintenant",
+  "forms.crossseed-settings.description": "Trouve des candidats cross-seed à partir des données existantes.",
+  "forms.crossseed-settings.fields.enabled.help": "Interrupteur principal de ce worker.",
+  "forms.crossseed-settings.fields.enabled.label": "Activé (auto on complete)",
+  "forms.crossseed-settings.fields.intervalSec.help": "Fréquence de réveil du worker.",
+  "forms.crossseed-settings.fields.intervalSec.label": "Scan intervalle (secondes)",
+  "forms.crossseed-settings.fields.intervalSec.placeholder": "60",
+  "forms.crossseed-settings.fields.onlyComplete.label": "Only send terminé torrents",
+  "forms.crossseed-settings.fields.skipIfPresent.label": "Ignorer si déjà sur la cible",
+  "forms.crossseed-settings.fields.targetGatewayIdsText.help": "One passerelle id per line.",
+  "forms.crossseed-settings.fields.targetGatewayIdsText.label": "Target passerelle IDs",
+  "forms.crossseed-settings.title": "Cibles cross-seed et scan",
+  "pages.crossseed.title": "Cross-seed",
+  "panels.crossseed.title": "Cross-seed"
+}

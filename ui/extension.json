@@ -1,75 +1,75 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.crossseed",
   "pages": [
     {
       "id": "crossseed",
-      "title": "Cross-seed",
+      "title": "pages.crossseed.title",
       "route": "/ext/org.fleet.crossseed/crossseed"
     }
   ],
   "actions": [
     {
       "id": "scan-now",
-      "label": "Scan now",
+      "label": "actions.scan-now.label",
       "target": "global",
       "primary": true
     },
     {
       "id": "cross-seed-now",
-      "label": "Cross-seed",
+      "label": "actions.cross-seed-now.label",
       "target": "selection"
     }
   ],
   "panels": [
     {
       "id": "crossseed",
-      "title": "Cross-seed",
+      "title": "panels.crossseed.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "crossseed-settings",
-      "title": "Cross-seed targets and scan",
+      "title": "forms.crossseed-settings.title",
       "fields": [
         {
           "name": "enabled",
-          "label": "Enabled (auto on complete)",
+          "label": "forms.crossseed-settings.fields.enabled.label",
           "kind": "boolean",
-          "help": "Master switch for this worker."
+          "help": "forms.crossseed-settings.fields.enabled.help"
         },
         {
           "name": "intervalSec",
-          "label": "Scan interval (seconds)",
+          "label": "forms.crossseed-settings.fields.intervalSec.label",
           "kind": "number",
           "required": true,
-          "help": "How often the worker wakes up.",
-          "placeholder": "60",
+          "help": "forms.crossseed-settings.fields.intervalSec.help",
+          "placeholder": "forms.crossseed-settings.fields.intervalSec.placeholder",
           "advanced": true
         },
         {
           "name": "onlyComplete",
-          "label": "Only send complete torrents",
+          "label": "forms.crossseed-settings.fields.onlyComplete.label",
           "kind": "boolean"
         },
         {
           "name": "skipIfPresent",
-          "label": "Skip if already on target",
+          "label": "forms.crossseed-settings.fields.skipIfPresent.label",
           "kind": "boolean"
         },
         {
           "name": "targetGatewayIdsText",
-          "label": "Target gateway IDs",
+          "label": "forms.crossseed-settings.fields.targetGatewayIdsText.label",
           "kind": "textarea",
-          "help": "One gateway id per line.",
+          "help": "forms.crossseed-settings.fields.targetGatewayIdsText.help",
           "rows": 6,
           "advanced": true
         }
       ],
       "loadMethod": "ext.crossseed.getSettings",
       "submitMethod": "ext.crossseed.saveSettings",
-      "description": "Find cross-seed candidates from existing data."
+      "description": "forms.crossseed-settings.description"
     }
   ]
 }
